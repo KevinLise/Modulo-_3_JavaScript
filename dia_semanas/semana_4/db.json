@@ -1,0 +1,9 @@
+{
+  "productos": [
+    {
+      "nombre": "tomate",
+      "precio": 450000,
+      "id": 2
+    }
+  ]
+}

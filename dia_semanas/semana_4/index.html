@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestor de Productos</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 600px; }
+    input { padding: 8px; width: 200px; margin: 4px; }
+    button { padding: 8px 12px; margin: 4px; cursor: pointer; }
+    li { margin: 8px 0; }
+    #mensaje { margin-top: 10px; font-weight: bold; }
+    .error { color: red; }
+    .exito { color: green; }
+  </style>
+</head>
+<body>
+
+  <h1>Gestor de Productos</h1>
+  <p>Agrega productos, se guardan localmente y se sincronizan con el servidor.</p>
+
+  <!-- TASK 2: formulario de entrada -->
+  <input type="text" id="inputNombre" placeholder="Nombre del producto">
+  <input type="number" id="inputPrecio" placeholder="Precio">
+  <button id="btnAgregar">Agregar</button>
+  <button id="btnSincronizar">Sincronizar con API</button>
+
+  <!-- mensaje de exito o error -->
+  <div id="mensaje"></div>
+
+  <!-- TASK 3: lista de productos -->
+  <ul id="listaProductos"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
